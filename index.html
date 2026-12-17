@@ -1,12 +1,25 @@
-
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Stargazers log</title>
-  </head>
-  <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
-  </body>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Um registro dos repositórios que marquei com estrela no GitHub.">
+	<title>Repositórios estrelados</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+	<main class="page">
+		<header class="page-header">
+			<p class="eyebrow">Meu GitHub</p>
+			<h1>Repositórios estrelados</h1>
+			<p class="intro">Uma coleção de projetos que acompanho e admiro.</p>
+		</header>
+		<section aria-labelledby="repositories-heading">
+			<h2 id="repositories-heading">Repositórios</h2>
+			<p id="status" class="status" role="status" aria-live="polite">Carregando repositórios...</p>
+			<ul id="repositories" class="repository-list"></ul>
+		</section>
+	</main>
+</body>
 </html>
