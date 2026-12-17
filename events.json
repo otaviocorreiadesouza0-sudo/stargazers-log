@@ -1,0 +1,23 @@
+[
+  {
+    "name": "microsoft/TypeScript",
+    "description": "JavaScript with syntax for types.",
+    "language": "TypeScript",
+    "url": "https://github.com/microsoft/TypeScript",
+    "starredAt": "2026-12-10"
+  },
+  {
+    "name": "vitejs/vite",
+    "description": "Next generation frontend tooling.",
+    "language": "JavaScript",
+    "url": "https://github.com/vitejs/vite",
+    "starredAt": "2026-11-22"
+  },
+  {
+    "name": "python/cpython",
+    "description": "The Python programming language.",
+    "language": "Python",
+    "url": "https://github.com/python/cpython",
+    "starredAt": "2026-10-05"
+  }
+]
